@@ -1,6 +1,6 @@
 (function () {
   const SITE_NAME = "Kim donghyun";
-  const ASSET_V = "20261115c";
+  const ASSET_V = "20261127a";
 
   function assetUrl(path) {
     const value = String(path || "");
@@ -115,6 +115,7 @@
   }
 
   async function loadNarratives(collectionId, folder) {
+    if (collectionId === "Love is") return { ko: "", en: "" };
     const base =
       "menu/" +
       encodeURIComponent(folder || "Work") +
