@@ -238,6 +238,7 @@ async function generateCollectionImagesJson(collectionId) {
   await fs.writeFile(path.join(dir, "bag.json"), payload, "utf8");
   await fs.writeFile(path.join(dir, "cap.json"), payload, "utf8");
   await fs.writeFile(path.join(dir, "arc.json"), payload, "utf8");
+  await fs.writeFile(path.join(dir, "now.json"), payload, "utf8");
   return { count: images.length, background: backgroundFile, optimized };
 }
 
@@ -507,6 +508,7 @@ async function writeLibraryImages(dir, urlPrefix, collectionId, options) {
   await fs.writeFile(path.join(folder, "bag.json"), payload, "utf8");
   await fs.writeFile(path.join(folder, "cap.json"), payload, "utf8");
   await fs.writeFile(path.join(folder, "arc.json"), payload, "utf8");
+  await fs.writeFile(path.join(folder, "now.json"), payload, "utf8");
   return { count: images.length, optimized, images, groups: groups.length };
 }
 
