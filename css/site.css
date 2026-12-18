@@ -407,12 +407,12 @@ body.menu-open .topbar {
   margin-top: 64px;
   padding: 72px 8vw 80px;
   min-height: calc(100vh - 64px);
-  font-family: Helvetica, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Crimson Text", Georgia, serif;
 }
 
 .contact-doc p,
 .contact-doc span {
-  font-family: Helvetica, "Helvetica Neue", Arial, sans-serif;
+  font-family: inherit;
 }
 
 .intro-photo {
