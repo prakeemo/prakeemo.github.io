@@ -927,6 +927,14 @@ body[data-menu="text"] .work-index nav {
   white-space: pre-wrap;
 }
 
+@media (min-width: 801px) {
+  .brand,
+  .top-action,
+  .back-link {
+    font-size: 31.5px;
+  }
+}
+
 @media (max-width: 800px) {
   .brand,
   .top-action,
