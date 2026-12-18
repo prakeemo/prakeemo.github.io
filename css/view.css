@@ -928,9 +928,7 @@ body[data-menu="text"] .work-index nav {
 }
 
 @media (min-width: 801px) {
-  .brand,
-  .top-action,
-  .back-link {
+  .brand {
     font-size: 24.15px;
   }
 }
