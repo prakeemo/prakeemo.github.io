@@ -12,6 +12,7 @@ const { PROJECT, WEB, MENU_DIR } = require("./paths");
 const dest = fs.mkdtempSync(path.join(os.tmpdir(), "prakeemo-site-"));
 fs.cpSync(WEB, dest, { recursive: true });
 fs.cpSync(MENU_DIR, path.join(dest, "menu"), { recursive: true });
+fs.writeFileSync(path.join(dest, "CNAME"), "kimdonghyun.org\n");
 
 const result = spawnSync(process.execPath, [
   path.join(PROJECT, "node_modules", "gh-pages", "bin", "gh-pages.js"),
