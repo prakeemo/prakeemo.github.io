@@ -2,16 +2,20 @@
   "background": null,
   "images": [
     {
-      "src": "menu/C.V/Circuit - Suejin Hong, 2025 (single channel video work) Drone Operation/Exhibition at Kunst(zeus)haus (Switzerland)/fit/1.jpg",
+      "src": "menu/C.V/Circuit - Suejin Hong, 2025 (single channel video work) Drone Operation/Exhibition at Kunst(zeus)haus (Switzerland)/see/1.jpg",
       "alt": "1"
     },
     {
-      "src": "menu/C.V/Circuit - Suejin Hong, 2025 (single channel video work) Drone Operation/Exhibition at Kunst(zeus)haus (Switzerland)/fit/2.jpg",
+      "src": "menu/C.V/Circuit - Suejin Hong, 2025 (single channel video work) Drone Operation/Exhibition at Kunst(zeus)haus (Switzerland)/see/2.jpg",
       "alt": "2"
     },
     {
-      "src": "menu/C.V/Circuit - Suejin Hong, 2025 (single channel video work) Drone Operation/Exhibition at Kunst(zeus)haus (Switzerland)/fit/3.jpg",
+      "src": "menu/C.V/Circuit - Suejin Hong, 2025 (single channel video work) Drone Operation/Exhibition at Kunst(zeus)haus (Switzerland)/see/3.jpg",
       "alt": "3"
+    },
+    {
+      "src": "menu/C.V/Circuit - Suejin Hong, 2025 (single channel video work) Drone Operation/Exhibition at Kunst(zeus)haus (Switzerland)/see/4.jpg",
+      "alt": "4"
     }
   ]
 }
